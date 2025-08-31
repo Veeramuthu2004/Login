@@ -1,0 +1,91 @@
+.container{
+background-image: url(https://img.freepik.com/free-photo/door-leading-magical-world_23-2151038446.jpg?t=st=1717504226~exp=1717507826~hmac=11319541fb4e86e1c7ecaf434459f5f5adf1ec4cedf3440953c71d88ca96a524&w=996);
+border-radius: 75px;
+margin-top: 0px;
+padding-top: 50px;
+box-shadow: 2px 3px 10px ;
+text-align: center;
+width: 400px;
+height: 400px;
+position: relative;
+display: block;
+background-position-x: center ;
+background-size: 700px ;
+}
+.username > input{
+    padding: 8px;
+    height: 15px;
+    border-radius: 22px;
+    width:160px;
+    text-align: center;
+}
+.password > input{
+    padding: 8px;
+    height: 15px;
+    margin-top: 20px;
+    border-radius: 22px;
+    width:160px;
+    text-align: center;
+}
+
+.Login > button{
+     margin: 20px;
+    border-radius: 22px;
+    width:80px;
+    height:40px;
+
+    
+}
+.bottom{
+    padding: 20px;
+}
+.images{
+    margin-top: 20px;
+    display: block;
+    height:700px;
+    width: 1450px;;
+    position: relative;
+   background-position-x:right;
+    background-image: url(https://img.freepik.com/free-photo/door-leading-magical-world_23-2151038343.jpg?t=st=1717507047~exp=1717510647~hmac=dd25f51b42331d2b79dc0abc562ebacdd9c83665ebfb59186de1846a90fb4ed9&w=996);
+}
+.rm{
+    padding: 15px;
+}
+.fp{
+    padding-inline-start: 90px;
+    margin-right: 20px;
+    text-align: right;
+}
+h1{
+    margin: 20px;
+    padding: 10px;
+}
+.Login > button:hover{
+    transition:1s;
+    background: rgb(56,130,209);
+    color:white;
+}
+.text-animation{
+    color: #ffff;
+    border-radius: 3px solid orangered ;
+    width: 0;
+    white-space: nowrap;
+    overflow:hidden;
+    animation: typing steps(20,end)forwards
+    infinite 8s
+}
+@keyframes typing{
+    0%{
+    width: 0;
+    }
+    50%{
+    width: 100%;
+    }
+}
+
+#message{
+    text-align: center;
+    margin-top: 15px;
+    color: green;
+    font-weight: bold;
+}
